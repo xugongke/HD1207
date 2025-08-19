@@ -1,0 +1,15 @@
+caijiban\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/event_groups.c
+caijiban\event_groups.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+caijiban\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+caijiban\event_groups.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+caijiban\event_groups.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+caijiban\event_groups.o: ../Core/Inc/FreeRTOSConfig.h
+caijiban\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+caijiban\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+caijiban\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+caijiban\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+caijiban\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+caijiban\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+caijiban\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+caijiban\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+caijiban\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h

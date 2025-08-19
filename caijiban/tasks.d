@@ -1,0 +1,16 @@
+caijiban\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/tasks.c
+caijiban\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+caijiban\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+caijiban\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+caijiban\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+caijiban\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+caijiban\tasks.o: ../Core/Inc/FreeRTOSConfig.h
+caijiban\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+caijiban\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+caijiban\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+caijiban\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+caijiban\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+caijiban\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+caijiban\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+caijiban\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+caijiban\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h

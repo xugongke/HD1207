@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "spi.h": "c",
+        "main.h": "c",
+        "ad7124_console_app.h": "c"
+    }
+}
